@@ -124,6 +124,10 @@ jobs:
       # builds have asset URLs baked in, so a file removed from git must keep
       # serving. Prune by hand when a path is provably unreferenced.
       #
+      # The turntable models in machines/ (.glsl + .json) stay out: they are
+      # the sources the -@orig.mp4 files are rendered from, not assets, and
+      # no-overwrites.sh lets them change in place.
+      #
       # No cache purge afterwards, deliberately: new paths have nothing cached,
       # overwrites are refused, and the cache rule does not cache error
       # responses — so there is nothing an edge could be holding that this run
@@ -134,5 +138,6 @@ jobs:
             --endpoint-url "$ENDPOINT" \
             --exclude '.git/*' --exclude '.github/*' --exclude '.githooks/*' \
             --exclude '*.glb' --exclude '*.lottie' --exclude '*.wasm' \
+            --exclude 'machines/*.glsl' --exclude 'machines/*.json' \
             --cache-control "$CACHE_CONTROL" \
             $SIZE_ONLY --no-progress

@@ -56,6 +56,10 @@ not depend on Google's CDN. The folder is named after the three.js release whose
 files into a **new** folder and updating `DRACO_DECODER_PATH` in the app repo,
 never replacing these.
 
+## `machines/`
+
+A rendered turntable `<slug>-@orig.mp4` has its model next to it: `<slug>.glsl` (the shape) and `<slug>.json` (camera and line widths), made with the machine-turntables skill in `bluehealth-dx`. The older videos came from an image model and have none. The models are sources, not assets: the sync leaves them out of the bucket, and the immutability check lets them change in place. A redraw still needs a new mp4 filename.
+
 ## Publishing
 
 Push to `main`. [`.github/workflows/sync-r2.yml`](.github/workflows/sync-r2.yml)
