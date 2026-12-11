@@ -19,8 +19,10 @@
 # bucket because the sync runs without --delete.
 set -eu
 
-# The repo's own tooling and docs are not published assets.
-EXCLUDES=". :!.github :!README.md :!.githooks"
+# The repo's own tooling and docs are not published assets, and neither are the
+# turntable models in machines/ (.glsl + .json): they are sources, edited in
+# place, and the sync skips them.
+EXCLUDES=". :!.github :!README.md :!.githooks :!machines/*.glsl :!machines/*.json"
 
 if [ "${1:-}" = "--staged" ]; then
   # shellcheck disable=SC2086

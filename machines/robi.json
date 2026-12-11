@@ -1,0 +1,17 @@
+{
+  "sceneFile": "robi.glsl",
+  "frames": 144,
+  "yaw0": 32.5,
+  "size": 2880,
+  "cam": {
+    "target": [0, 0.36, 0],
+    "elevation": 28,
+    "distance": 10,
+    "frameWidth": 3.55,
+    "boundR": 1.6
+  },
+  "widths": { "silhouette": 10, "occlusion": 8, "crease": 6, "feature": 5.5 },
+  "depthThr": 0.04,
+  "creaseDeg": 32,
+  "ink": [42, 20, 12]
+}

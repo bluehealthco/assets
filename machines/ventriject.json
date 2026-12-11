@@ -1,0 +1,17 @@
+{
+  "sceneFile": "ventriject.glsl",
+  "frames": 144,
+  "yaw0": 22.5,
+  "size": 2880,
+  "cam": {
+    "target": [0, 0.16, 0],
+    "elevation": 34,
+    "distance": 10,
+    "frameWidth": 3.3,
+    "boundR": 1.4
+  },
+  "widths": { "silhouette": 10, "occlusion": 8, "crease": 6, "feature": 5.5 },
+  "depthThr": 0.04,
+  "creaseDeg": 32,
+  "ink": [42, 20, 12]
+}
